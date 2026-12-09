@@ -2,42 +2,42 @@
 <manifest>
 
   <!-- LineageOS additions -->
-  <project name="CalyxOS/platform_external_exfatprogs" path="external/exfatprogs" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_external_google-fonts_google-sans-flex" path="external/google-fonts/google-sans-flex" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_hardware_samsung_slsi_nfc" path="hardware/samsung_slsi/nfc" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_packages_apps_Aperture" path="packages/apps/Aperture" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_packages_apps_AudioFX" path="packages/apps/AudioFX" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_packages_apps_Camelot" path="packages/apps/Camelot" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_packages_apps_DeskClock" path="packages/apps/DeskClock" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_packages_apps_Etar" path="packages/apps/Etar" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_packages_apps_EuiccPolicy" path="packages/apps/EuiccPolicy" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_packages_apps_ExactCalculator" path="packages/apps/ExactCalculator" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_packages_apps_Gallery2" path="packages/apps/Gallery2" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_packages_apps_Glimpse" path="packages/apps/Glimpse" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_packages_apps_Recorder" path="packages/apps/Recorder" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_packages_apps_SimpleDeviceConfig" path="packages/apps/SimpleDeviceConfig" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_packages_apps_Twelve" path="packages/apps/Twelve" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_packages_resources_devicesettings" path="packages/resources/devicesettings" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_prebuilts_extract-tools" path="prebuilts/extract-tools" groups="lineage" remote="gitlab" clone-depth="1" />
-  <project name="CalyxOS/platform_tools_extract-utils" path="tools/extract-utils" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/vendor_crowdin" path="vendor/crowdin" groups="lineage" remote="gitlab" />
+  <project name="CalyxOS/platform_external_exfatprogs" path="external/exfatprogs" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_external_google-fonts_google-sans-flex" path="external/google-fonts/google-sans-flex" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_hardware_samsung_slsi_nfc" path="hardware/samsung_slsi/nfc" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_packages_apps_Aperture" path="packages/apps/Aperture" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_packages_apps_AudioFX" path="packages/apps/AudioFX" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_packages_apps_Camelot" path="packages/apps/Camelot" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_packages_apps_DeskClock" path="packages/apps/DeskClock" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_packages_apps_Etar" path="packages/apps/Etar" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_packages_apps_EuiccPolicy" path="packages/apps/EuiccPolicy" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_packages_apps_ExactCalculator" path="packages/apps/ExactCalculator" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_packages_apps_Gallery2" path="packages/apps/Gallery2" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_packages_apps_Glimpse" path="packages/apps/Glimpse" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_packages_apps_Recorder" path="packages/apps/Recorder" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_packages_apps_SimpleDeviceConfig" path="packages/apps/SimpleDeviceConfig" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_packages_apps_Twelve" path="packages/apps/Twelve" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_packages_resources_devicesettings" path="packages/resources/devicesettings" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_prebuilts_extract-tools" path="prebuilts/extract-tools" groups="lineage" remote="gitlab" clone-depth="1" revision="android17" />
+  <project name="CalyxOS/platform_tools_extract-utils" path="tools/extract-utils" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/vendor_crowdin" path="vendor/crowdin" groups="lineage" remote="gitlab" revision="android17" />
 
   <!-- Legacy AOSP additions -->
-  <project name="CalyxOS/platform_hardware_qcom_sm7250_display" path="hardware/qcom/sm7250/display" groups="lineage,qcom_sm7250" remote="gitlab" />
-  <project name="CalyxOS/platform_hardware_qcom_sm7250_gps" path="hardware/qcom/sm7250/gps" groups="lineage,qcom_sm7250" remote="gitlab" />
+  <project name="CalyxOS/platform_hardware_qcom_sm7250_display" path="hardware/qcom/sm7250/display" groups="lineage,qcom_sm7250" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_hardware_qcom_sm7250_gps" path="hardware/qcom/sm7250/gps" groups="lineage,qcom_sm7250" remote="gitlab" revision="android17" />
 
   <!-- Inline kernel build -->
   <project name="kernel/prebuilts/build-tools" path="prebuilts/kernel-build-tools" clone-depth="1" revision="main-kernel-2025" />
-  <project name="CalyxOS/platform_prebuilts_tools-lineage" path="prebuilts/tools-lineage" groups="lineage" remote="gitlab" clone-depth="1" />
+  <project name="CalyxOS/platform_prebuilts_tools-lineage" path="prebuilts/tools-lineage" groups="lineage" remote="gitlab" clone-depth="1" revision="android17" />
 
   <!-- CodeLinaro additions -->
-  <project name="CalyxOS/device_qcom_sepolicy" path="device/qcom/sepolicy" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/device_qcom_sepolicy_vndr_legacy-um" path="device/qcom/sepolicy_vndr/legacy-um" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/device_qcom_sepolicy_vndr_sm8650" path="device/qcom/sepolicy_vndr/sm8650" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_external_ant-wireless_hidl" path="external/ant-wireless/hidl" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_external_json-c" path="external/json-c" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_hardware_qcom-caf_bootctrl" path="hardware/qcom-caf/bootctrl" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_hardware_qcom-caf_common" path="hardware/qcom-caf/common" groups="lineage" remote="gitlab" >
+  <project name="CalyxOS/device_qcom_sepolicy" path="device/qcom/sepolicy" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/device_qcom_sepolicy_vndr_legacy-um" path="device/qcom/sepolicy_vndr/legacy-um" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/device_qcom_sepolicy_vndr_sm8650" path="device/qcom/sepolicy_vndr/sm8650" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_external_ant-wireless_hidl" path="external/ant-wireless/hidl" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_external_json-c" path="external/json-c" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_hardware_qcom-caf_bootctrl" path="hardware/qcom-caf/bootctrl" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_hardware_qcom-caf_common" path="hardware/qcom-caf/common" groups="lineage" remote="gitlab" revision="android17" >
     <!-- add guard for AOSP hardware/qcom dir -->
     <linkfile src="os_pickup_aosp.mk" dest="hardware/qcom/Android.mk" />
     <!-- add guards for CAF repositories -->
@@ -46,76 +46,76 @@
     <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8350/Android.bp" />
     <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8650/Android.bp" />
   </project>
-  <project name="CalyxOS/platform_hardware_qcom-caf_sm8250_audio" path="hardware/qcom-caf/sm8250/audio" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_hardware_qcom-caf_sm8250_display" path="hardware/qcom-caf/sm8250/display" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_hardware_qcom-caf_sm8250_media" path="hardware/qcom-caf/sm8250/media" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_hardware_qcom-caf_sm8350_audio" path="hardware/qcom-caf/sm8350/audio" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_hardware_qcom-caf_sm8350_display" path="hardware/qcom-caf/sm8350/display" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_hardware_qcom-caf_sm8650_audio_agm" path="hardware/qcom-caf/sm8650/audio/agm" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_hardware_qcom-caf_sm8650_audio_graphservices" path="hardware/qcom-caf/sm8650/audio/graphservices" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_hardware_qcom-caf_sm8650_audio_pal" path="hardware/qcom-caf/sm8650/audio/pal" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_hardware_qcom-caf_sm8650_audio_primary-hal" path="hardware/qcom-caf/sm8650/audio/primary-hal" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_hardware_qcom-caf_sm8650_data-ipa-cfg-mgr" path="hardware/qcom-caf/sm8650/data-ipa-cfg-mgr" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_hardware_qcom-caf_sm8650_dataipa" path="hardware/qcom-caf/sm8650/dataipa" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_hardware_qcom-caf_sm8650_display" path="hardware/qcom-caf/sm8650/display" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_hardware_qcom-caf_thermal" path="hardware/qcom-caf/thermal" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_hardware_qcom-caf_thermal-legacy-um" path="hardware/qcom-caf/thermal-legacy-um" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/platform_hardware_qcom-caf_wlan" path="hardware/qcom-caf/wlan" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/vendor_codeaurora_telephony" path="vendor/codeaurora/telephony" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/vendor_qcom_opensource_audio-hal_st-hal" path="vendor/qcom/opensource/audio-hal/st-hal" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/vendor_qcom_opensource_audio-hal_st-hal-ar-legacy" path="vendor/qcom/opensource/audio-hal/st-hal-ar-legacy" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/vendor_qcom_opensource_commonsys_display" path="vendor/qcom/opensource/commonsys/display" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/vendor_qcom_opensource_commonsys_fm" path="vendor/qcom/opensource/commonsys/fm" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/vendor_qcom_opensource_commonsys_wfd" path="vendor/qcom/opensource/commonsys/wfd" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/vendor_qcom_opensource_commonsys-intf_display" path="vendor/qcom/opensource/commonsys-intf/display" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/vendor_qcom_opensource_core-utils-sys" path="vendor/qcom/opensource/core-utils-sys" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/vendor_qcom_opensource_core-utils-vendor" path="vendor/qcom/opensource/core-utils-vendor" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/vendor_qcom_opensource_data-ipa-cfg-mgr-legacy-um" path="vendor/qcom/opensource/data-ipa-cfg-mgr-legacy-um" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/vendor_qcom_opensource_dataservices" path="vendor/qcom/opensource/dataservices" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/vendor_qcom_opensource_display" path="vendor/qcom/opensource/display" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/vendor_qcom_opensource_healthd-ext" path="vendor/qcom/opensource/healthd-ext" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/vendor_qcom_opensource_interfaces" path="vendor/qcom/opensource/interfaces" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/vendor_qcom_opensource_libqspa" path="vendor/qcom/opensource/libqspa" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/vendor_qcom_opensource_libvmmem" path="vendor/qcom/opensource/libvmmem" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/vendor_qcom_opensource_power" path="vendor/qcom/opensource/power" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/vendor_qcom_opensource_thermal-engine" path="vendor/qcom/opensource/thermal-engine" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/vendor_qcom_opensource_usb" path="vendor/qcom/opensource/usb" groups="lineage" remote="gitlab" />
-  <project name="CalyxOS/vendor_qcom_opensource_vibrator" path="vendor/qcom/opensource/vibrator" groups="lineage" remote="gitlab" />
+  <project name="CalyxOS/platform_hardware_qcom-caf_sm8250_audio" path="hardware/qcom-caf/sm8250/audio" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_hardware_qcom-caf_sm8250_display" path="hardware/qcom-caf/sm8250/display" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_hardware_qcom-caf_sm8250_media" path="hardware/qcom-caf/sm8250/media" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_hardware_qcom-caf_sm8350_audio" path="hardware/qcom-caf/sm8350/audio" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_hardware_qcom-caf_sm8350_display" path="hardware/qcom-caf/sm8350/display" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_hardware_qcom-caf_sm8650_audio_agm" path="hardware/qcom-caf/sm8650/audio/agm" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_hardware_qcom-caf_sm8650_audio_graphservices" path="hardware/qcom-caf/sm8650/audio/graphservices" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_hardware_qcom-caf_sm8650_audio_pal" path="hardware/qcom-caf/sm8650/audio/pal" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_hardware_qcom-caf_sm8650_audio_primary-hal" path="hardware/qcom-caf/sm8650/audio/primary-hal" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_hardware_qcom-caf_sm8650_data-ipa-cfg-mgr" path="hardware/qcom-caf/sm8650/data-ipa-cfg-mgr" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_hardware_qcom-caf_sm8650_dataipa" path="hardware/qcom-caf/sm8650/dataipa" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_hardware_qcom-caf_sm8650_display" path="hardware/qcom-caf/sm8650/display" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_hardware_qcom-caf_thermal" path="hardware/qcom-caf/thermal" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_hardware_qcom-caf_thermal-legacy-um" path="hardware/qcom-caf/thermal-legacy-um" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/platform_hardware_qcom-caf_wlan" path="hardware/qcom-caf/wlan" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/vendor_codeaurora_telephony" path="vendor/codeaurora/telephony" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/vendor_qcom_opensource_audio-hal_st-hal" path="vendor/qcom/opensource/audio-hal/st-hal" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/vendor_qcom_opensource_audio-hal_st-hal-ar-legacy" path="vendor/qcom/opensource/audio-hal/st-hal-ar-legacy" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/vendor_qcom_opensource_commonsys_display" path="vendor/qcom/opensource/commonsys/display" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/vendor_qcom_opensource_commonsys_fm" path="vendor/qcom/opensource/commonsys/fm" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/vendor_qcom_opensource_commonsys_wfd" path="vendor/qcom/opensource/commonsys/wfd" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/vendor_qcom_opensource_commonsys-intf_display" path="vendor/qcom/opensource/commonsys-intf/display" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/vendor_qcom_opensource_core-utils-sys" path="vendor/qcom/opensource/core-utils-sys" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/vendor_qcom_opensource_core-utils-vendor" path="vendor/qcom/opensource/core-utils-vendor" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/vendor_qcom_opensource_data-ipa-cfg-mgr-legacy-um" path="vendor/qcom/opensource/data-ipa-cfg-mgr-legacy-um" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/vendor_qcom_opensource_dataservices" path="vendor/qcom/opensource/dataservices" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/vendor_qcom_opensource_display" path="vendor/qcom/opensource/display" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/vendor_qcom_opensource_healthd-ext" path="vendor/qcom/opensource/healthd-ext" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/vendor_qcom_opensource_interfaces" path="vendor/qcom/opensource/interfaces" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/vendor_qcom_opensource_libqspa" path="vendor/qcom/opensource/libqspa" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/vendor_qcom_opensource_libvmmem" path="vendor/qcom/opensource/libvmmem" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/vendor_qcom_opensource_power" path="vendor/qcom/opensource/power" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/vendor_qcom_opensource_thermal-engine" path="vendor/qcom/opensource/thermal-engine" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/vendor_qcom_opensource_usb" path="vendor/qcom/opensource/usb" groups="lineage" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/vendor_qcom_opensource_vibrator" path="vendor/qcom/opensource/vibrator" groups="lineage" remote="gitlab" revision="android17" />
 
   <!-- Devices -->
 
   <!-- Fairphone 4 -->
-  <project name="CalyxOS/device_fairphone_FP4" path="device/fairphone/FP4" remote="gitlab" />
-  <project name="CalyxOS/kernel_fairphone_sm7225" path="kernel/fairphone/sm7225" remote="gitlab" />
+  <project name="CalyxOS/device_fairphone_FP4" path="device/fairphone/FP4" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/kernel_fairphone_sm7225" path="kernel/fairphone/sm7225" remote="gitlab" revision="android17" />
 
   <!-- Fairphone 5 -->
-  <project name="CalyxOS/device_fairphone_FP5" path="device/fairphone/FP5" remote="gitlab" />
-  <project name="CalyxOS/kernel_fairphone_qcm6490" path="kernel/fairphone/qcm6490" remote="gitlab" />
+  <project name="CalyxOS/device_fairphone_FP5" path="device/fairphone/FP5" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/kernel_fairphone_qcm6490" path="kernel/fairphone/qcm6490" remote="gitlab" revision="android17" />
 
   <!-- Fairphone 6 -->
-  <project name="CalyxOS/device_fairphone_FP6" path="device/fairphone/FP6" remote="gitlab" />
-  <project name="CalyxOS/kernel_fairphone_sm7635" path="kernel/fairphone/sm7635" remote="gitlab" />
-  <project name="CalyxOS/kernel_fairphone_sm7635-devicetrees" path="kernel/fairphone/sm7635-devicetrees" remote="gitlab" />
-  <project name="CalyxOS/kernel_fairphone_sm7635-modules" path="kernel/fairphone/sm7635-modules" remote="gitlab" />
+  <project name="CalyxOS/device_fairphone_FP6" path="device/fairphone/FP6" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/kernel_fairphone_sm7635" path="kernel/fairphone/sm7635" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/kernel_fairphone_sm7635-devicetrees" path="kernel/fairphone/sm7635-devicetrees" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/kernel_fairphone_sm7635-modules" path="kernel/fairphone/sm7635-modules" remote="gitlab" revision="android17" />
 
   <!-- Motorola sm6225 -->
-  <project name="CalyxOS/device_motorola_devon" path="device/motorola/devon" remote="gitlab" />
-  <project name="CalyxOS/device_motorola_hawao" path="device/motorola/hawao" remote="gitlab" />
-  <project name="CalyxOS/device_motorola_rhode" path="device/motorola/rhode" remote="gitlab" />
-  <project name="CalyxOS/device_motorola_sm6225-common" path="device/motorola/sm6225-common" remote="gitlab" />
-  <project name="CalyxOS/kernel_motorola_sm6225" path="kernel/motorola/sm6225" remote="gitlab" />
+  <project name="CalyxOS/device_motorola_devon" path="device/motorola/devon" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/device_motorola_hawao" path="device/motorola/hawao" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/device_motorola_rhode" path="device/motorola/rhode" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/device_motorola_sm6225-common" path="device/motorola/sm6225-common" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/kernel_motorola_sm6225" path="kernel/motorola/sm6225" remote="gitlab" revision="android17" />
 
   <!-- Motorola sm6375 -->
-  <project name="CalyxOS/device_motorola_bangkk" path="device/motorola/bangkk" remote="gitlab" />
-  <project name="CalyxOS/device_motorola_fogo" path="device/motorola/fogo" remote="gitlab" />
-  <project name="CalyxOS/device_motorola_fogos" path="device/motorola/fogos" remote="gitlab" />
-  <project name="CalyxOS/device_motorola_sm6375-common" path="device/motorola/sm6375-common" remote="gitlab" />
-  <project name="CalyxOS/kernel_motorola_sm6375" path="kernel/motorola/sm6375" remote="gitlab" />
+  <project name="CalyxOS/device_motorola_bangkk" path="device/motorola/bangkk" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/device_motorola_fogo" path="device/motorola/fogo" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/device_motorola_fogos" path="device/motorola/fogos" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/device_motorola_sm6375-common" path="device/motorola/sm6375-common" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/kernel_motorola_sm6375" path="kernel/motorola/sm6375" remote="gitlab" revision="android17" />
 
-  <project name="CalyxOS/platform_hardware_motorola" path="hardware/motorola" groups="lineage" remote="gitlab" />
+  <project name="CalyxOS/platform_hardware_motorola" path="hardware/motorola" groups="lineage" remote="gitlab" revision="android17" />
 
   <!-- SHIFTphone 8 -->
-  <project name="CalyxOS/device_shift_otter" path="device/shift/otter" remote="gitlab" />
-  <project name="CalyxOS/kernel_shift_qcm6490" path="kernel/shift/qcm6490" remote="gitlab" />
+  <project name="CalyxOS/device_shift_otter" path="device/shift/otter" remote="gitlab" revision="android17" />
+  <project name="CalyxOS/kernel_shift_qcm6490" path="kernel/shift/qcm6490" remote="gitlab" revision="android17" />
 
 </manifest>
