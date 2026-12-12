@@ -1028,7 +1028,7 @@
   <project path="system/update_engine" name="platform/system/update_engine" groups="pdk" />
   <project path="system/usb" name="CalyxOS/platform_system_usb" groups="pdk" remote="gitlab" />
   <project path="system/usb_info_tools" name="platform/system/usb_info_tools" groups="pdk" />
-  <project path="system/vold" name="platform/system/vold" groups="pdk" />
+  <project path="system/vold" name="CalyxOS/platform_system_vold" groups="pdk" remote="gitlab" />
   <project path="system/weaver" name="platform/system/weaver" groups="pdk" />
   <project path="system/zygote" name="CalyxOS/platform_system_zygote" groups="pdk" remote="gitlab" />
   <project path="test/dittosuite" name="platform/test/dittosuite" groups="pdk" />
